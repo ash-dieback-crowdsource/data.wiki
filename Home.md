@@ -1,4 +1,8 @@
-Welcome to the ash dieback crowdsource wiki!
+Welcome to the ash dieback crowdsource wiki! In this wiki we aim to crowdsource information and genomic resources for Ash Dieback. 
+
+So far, the transcriptomes of two infected Ash samples have been sequenced:
+
+* 2 samples from Ashwellthorpe lower wood (The Sainsbury Laboratory).
 
 ## Contributors [List of all contributors .. to date! ](https://github.com/ash-dieback-crowdsource/data/wiki/Contributors)
 
