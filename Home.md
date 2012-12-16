@@ -15,3 +15,5 @@ So far, the transcriptomes of two infected Ash samples have been sequenced:
 13 Dec 2012 - [AT1 RNA-seq transcripts blastx-ed against eukaryotic protein database show high proportion of fungal enrichment](http://oadb.tsl.ac.uk/?p=196)
 
 13 Dec 2012 - [Nep1-like proteins (NLPs) identified in AT1 assembled transcripts using tblastn](http://oadb.tsl.ac.uk/?p=235)
+
+15 Dec 2012 - [How useful is the AT1 assembly?](http://oadb.tsl.ac.uk/?p=254)
