@@ -17,3 +17,5 @@ So far, the transcriptomes of two infected Ash samples have been sequenced:
 13 Dec 2012 - [Nep1-like proteins (NLPs) identified in AT1 assembled transcripts using tblastn](http://oadb.tsl.ac.uk/?p=235)
 
 16 Dec 2012 - [How useful is the AT1 assembly?](http://oadb.tsl.ac.uk/?p=254)
+
+17 Dec 2012 - predicted proteins Pfam domains and map to GO, KOG, PRK and EC numbers
