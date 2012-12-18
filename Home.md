@@ -18,4 +18,4 @@ So far, the transcriptomes of two infected Ash samples have been sequenced:
 
 16 Dec 2012 - [How useful is the AT1 assembly?](http://oadb.tsl.ac.uk/?p=254)
 
-17 Dec 2012 - predicted proteins Pfam domains and map to GO, KOG, PRK and EC numbers
+17 Dec 2012 - [Comments on predicted proteins Pfam domains and map to GO, KOG, PRK and EC numbers](http://www.sequenceanalysis.co.uk/CrowdSourcing/)
