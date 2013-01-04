@@ -22,4 +22,6 @@ So far, the transcriptomes of two infected Ash samples have been sequenced:
 
 20 Dec 2012 - [brief comment on pfam for Avr of plant origin](http://www.sequenceanalysis.co.uk/CrowdSourcing/2012/12/20/ash-dieback-2/)
 
+21 Dec 2012 - [Phylogenetic tree of Chalaria fraxinea based on ITS / 5.8S rRNA sequences](http://oadb.tsl.ac.uk/?m=201212)
+
 21 Dec 2012 - [AT1 Transcript assemblies - which one?!](https://github.com/ash-dieback-crowdsource/data/issues/1)
