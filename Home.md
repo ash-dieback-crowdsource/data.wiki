@@ -21,3 +21,5 @@ So far, the transcriptomes of two infected Ash samples have been sequenced:
 17 Dec 2012 - [Comments on predicted proteins Pfam domains and map to GO, KOG, PRK and EC numbers](http://www.sequenceanalysis.co.uk/CrowdSourcing/2012/12/18/ash-dieback/)
 
 20 Dec 2012 - [brief comment on pfam for Avr of plant origin](http://www.sequenceanalysis.co.uk/CrowdSourcing/2012/12/20/ash-dieback-2/)
+
+21 Dec 2012 - [AT1 Transcript assemblies - which one?!](https://github.com/ash-dieback-crowdsource/data/issues/1)
