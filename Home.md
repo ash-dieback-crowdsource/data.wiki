@@ -25,3 +25,5 @@ So far, the transcriptomes of two infected Ash samples have been sequenced:
 21 Dec 2012 - [Phylogenetic tree of Chalaria fraxinea based on ITS / 5.8S rRNA sequences](http://oadb.tsl.ac.uk/?m=201212)
 
 21 Dec 2012 - [AT1 Transcript assemblies - which one?!](https://github.com/ash-dieback-crowdsource/data/issues/1)
+
+14 Jan 2013 - [Is the high representation of fungal transcripts in the infected ash material unusual or alarming?](https://github.com/ash-dieback-crowdsource/data/wiki/high_representation_of_fungal_transcripts)
