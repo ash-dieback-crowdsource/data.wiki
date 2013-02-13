@@ -1,8 +1,10 @@
 Welcome to the ash dieback crowdsource wiki! In this wiki we aim to crowdsource information and genomic resources for Ash Dieback. 
 
-So far, the transcriptomes of two infected Ash samples have been sequenced and the transcriptome of unifected Ash:
+So far, the transcriptomes of four infected Ash samples have been sequenced and the transcriptome of unifected Ash:
 
-* 2 samples of infected Ash from Ashwellthorpe lower wood (The Sainsbury Laboratory).
+* 2 samples of infected Ash from Ashwellthorpe lower wood (The Sainsbury Laboratory)
+* 1 sample of infected Ash from Holt Country Park (The Sainsbury Laboratory)
+* 1 sample of infected Ash from Upton Broad and Marshes (The Sainsbury Laboratory)
 * 1 sample of uninfected Ash from Ashwellthorpe lower wood (The Sainsbury Laboratory)
 
 ## Contributors [List of all contributors .. to date! ](https://github.com/ash-dieback-crowdsource/data/wiki/Contributors)
