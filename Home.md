@@ -28,3 +28,7 @@ So far, the transcriptomes of two infected Ash samples have been sequenced and t
 21 Dec 2012 - [AT1 Transcript assemblies - which one?!](https://github.com/ash-dieback-crowdsource/data/issues/1)
 
 14 Jan 2013 - [Is the high representation of fungal transcripts in the infected ash material unusual or alarming?](https://github.com/ash-dieback-crowdsource/data/wiki/high_representation_of_fungal_transcripts)
+
+25 Jan 2013 - [Analysis of the MAT1 locus of C. fraxinea KW1 isolate](http://oadb.tsl.ac.uk/?p=329)
+
+28 Jan 2013 - [AT1 and AT2 are of a different mating type to KW1](http://oadb.tsl.ac.uk/?p=340)
