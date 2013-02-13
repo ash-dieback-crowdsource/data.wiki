@@ -7,7 +7,7 @@ So far, the transcriptomes of four infected Ash samples have been sequenced and 
 * 1 sample of infected Ash from Upton Broad and Marshes (The Sainsbury Laboratory)
 * 1 sample of uninfected Ash from Ashwellthorpe lower wood (The Sainsbury Laboratory)
 
-The genome of a purified culture isolated from infected Ash collected at Kenninghall Wood has also been sequenced.
+The genome of a purified culture of Chalara fraxinea isolated from infected Ash collected at Kenninghall Wood has also been sequenced.
 
 ## Contributors [List of all contributors .. to date! ](https://github.com/ash-dieback-crowdsource/data/wiki/Contributors)
 
