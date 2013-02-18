@@ -105,7 +105,7 @@ Mean length 2000.53983661701 Median 1725 Min 204 Max 23327 Total Length 20815617
 CDS transcript stats 
 Mean length 1519.89082172033 Median 1272 Min 84 Max 22749 Total Length 15814464
 
-**Maker genebuild **
+**Maker genebuild**
 
 An alternative genebuild was generated with maker-2.10 using the above evidence files and trained augustus model.
 
