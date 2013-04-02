@@ -38,3 +38,5 @@ The genome of a purified culture of Chalara fraxinea isolated from infected Ash 
 28 Jan 2013 - [AT1 and AT2 are of a different mating type to KW1](http://oadb.tsl.ac.uk/?p=340)
 
 17 Feb 2013 - [Chalara fraxinea gene predictions](https://github.com/ash-dieback-crowdsource/data/wiki/Chalara-fraxinea-gene-predictions,-TGAC_Chalara_fraxinea_ass_s1v1_ann_v1.1)
+
+18 Mar 2013 - Forest Research [Strain mating type info for H.pseudoalbidus hp01](https://github.com/ash-dieback-crowdsource/data/tree/master/ash_dieback/h_pseudoalbidus/hp01) .. [Strain mating type info hp36](https://github.com/ash-dieback-crowdsource/data/tree/master/ash_dieback/h_pseudoalbidus/hp36)
