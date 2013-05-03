@@ -41,6 +41,6 @@ The genome of a purified culture of Chalara fraxinea isolated from infected Ash 
 
 18 Mar 2013 - Forest Research [Strain mating type info for H.pseudoalbidus and H.albidus](http://oadb.tsl.ac.uk/?p=476)
 
-03 May 2013 - [Putative alternative oxidase found in Chalara fraxinea] (https://github.com/ash-dieback-crowdsource/data/wiki/Putative-alternative-oxidase-found-in-Chalara-fraxinea) 
+03 May 2013 - [Putative alternative oxidase identified in Chalara fraxinea] (https://github.com/ash-dieback-crowdsource/data/wiki/Putative-alternative-oxidase-found-in-Chalara-fraxinea) 
 
 ## [Who is doing what](https://github.com/ash-dieback-crowdsource/data/wiki/Who-is-doing-what)
