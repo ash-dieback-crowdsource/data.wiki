@@ -1,6 +1,3 @@
-Title:
-Putative alternative oxidase identified in Chalara fraxinea
- 
 Contributors:
 Benjamin May, Mary Albury, Julia Shearman, Luke Young and Tony Moore
 University of Sussex
