@@ -43,4 +43,6 @@ The genome of a purified culture of Chalara fraxinea isolated from infected Ash 
 
 03 May 2013 - [Putative alternative oxidase identified in Chalara fraxinea] (https://github.com/ash-dieback-crowdsource/data/wiki/Putative-alternative-oxidase-identified-in-Chalara-fraxinea) 
 
+16th May 2013 - [Tree 35 Assembly Stats](https://github.com/ash-dieback-crowdsource/data/wiki/TGAC-Tree-35-Assemblies)
+
 ## [Who is doing what](https://github.com/ash-dieback-crowdsource/data/wiki/Who-is-doing-what)
