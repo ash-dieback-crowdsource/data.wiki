@@ -17,4 +17,6 @@ Scaffolds over 250 kbp long
 
 were then analysed for the presence of small Compositionally Non-Homogenous Domains (GC-rich regions) using IsoPlotter 2.3. [Elhaik et al](http://dx.doi.org/10.1093%2Fnar%2Fgkq532) [This figure](http://shar.es/ZBlOi) shows each of the scaffolds as black bars in which the white regions indicate statistically significant regions of non-homoegeneity, according to the method in [Elhaik et al](http://dx.doi.org/10.1093%2Fnar%2Fgkq532). 
 
-The 
+[These plots](http://shar.es/ZBZjr) show in greater detail the changes in GC percent across these scaffolds. Many have strong drops in the GC content. 
+
+The pattern of GC poor patches observed here is reminiscent of the 'isochore-like' regions observed around the regions carrying effector genes in  [Leptosphaeria macula's](http://en.wikipedia.org/wiki/Leptosphaeria_maculans) that are believed to be involved in the plasticity of that organisms genome and may contribute to increased evolutionary potential and an ability to change hosts quickly [see Raffaele and Kamoun, 2012](http://www.ncbi.nlm.nih.gov/pubmed/22565130).
