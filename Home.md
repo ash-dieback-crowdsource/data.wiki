@@ -45,4 +45,6 @@ The genome of a purified culture of Chalara fraxinea isolated from infected Ash 
 
 16th May 2013 - [Tree 35 Assembly Stats](https://github.com/ash-dieback-crowdsource/data/wiki/TGAC-Tree-35-Assemblies)
 
+26 May 2012 - [Compositionally Non Homogenous Domains identified](https://github.com/ash-dieback-crowdsource/data/wiki/Compositionally-Non-Homogenous-Domains-(CNHD)-in-draft-genome)
+
 ## [Who is doing what](https://github.com/ash-dieback-crowdsource/data/wiki/Who-is-doing-what)
