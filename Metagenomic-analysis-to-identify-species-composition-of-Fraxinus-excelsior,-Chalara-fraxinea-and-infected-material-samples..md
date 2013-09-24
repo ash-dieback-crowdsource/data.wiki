@@ -147,7 +147,7 @@ Mixed material:
         <tr>
             <td width="85">
                 <p align="center">
-                    <strong>Normalised reads</strong>
+                    <strong>Normalised transcripts</strong>
                 </p>
             </td>
             <td width="85">
@@ -157,7 +157,7 @@ Mixed material:
             </td>
             <td width="91">
                 <p align="center">
-                    <strong>Normalised reads</strong>
+                    <strong>Normalised transcript</strong>
                 </p>
             </td>
             <td width="84">
@@ -416,7 +416,7 @@ Mixed material:
     </tbody>
 </table>
 <p>
-    Table 1: Reads binned to Helotiales and Viridiplantae in normalised comparison for each sample.
+    Table 1: Transcripts binned to Helotiales and Viridiplantae in normalised comparison for each sample.
 </p>
 <p>
 In the data from <strong>Upton</strong> mixed material, 74% of the transcripts were not binned within the Helotiales or Viridiplantae, which is where    <em>C. fraxinea </em>and <em>F. excelsior</em> transcripts are expected to fall, based on the results from pure isolate of <em>C. fraxinea </em>and the
@@ -433,7 +433,7 @@ uninfected <em>F. excelsior</em>. In the Upton data, 34% of the total number of 
     Calosphaeriales. <em>T. minima</em> is a pathogen of grapevines and <em>Prunus</em> spp., however, the closely related <em>T. fraxinopennsylvanica</em>
     (anamorph: <em>Phaeoacremonium mortoniae</em>) has been observed in dead vascular tissue of declining ash tree branches (<em>Fraxinus latifolia</em>) in
 California (<a href="#_ENREF_1" title="Eskalen, 2005a #67">Eskalen, et al., 2005a</a>;    <a href="#_ENREF_2" title="Eskalen, 2005b #68">Eskalen, et al., 2005b</a>). It may be that <em>T. fraxinopennsylvanica</em> is present in the Holt material
-    and that the reads were assigned to the species <em>T. minima</em> because that is the most closely related species for which extensive sequence data
+    and that the transcripts were assigned to the species <em>T. minima</em> because that is the most closely related species for which extensive sequence data
     is available. 
 </p>
 <p>
@@ -443,7 +443,7 @@ For the nominally pure sample of <em>C. fraxinea</em> isolate <strong>KW1,</stro
 [Fig 1](http://img405.imageshack.us/img405/7825/byly.png): Metagenomic analysis of <em>Fraxinus excelsior</em>, <em>Chalara fraxinea</em> and four infected material samples (AT1, AT2, Upton and Holt).
 
 <p>
-Further analysis using alignments to the <em>F. excelsior</em> and <em>C. fraxinea </em>genome will help interpret whether or not other taxa such as<em>Togninia</em> sp., indicated to be present by the MEGAN analysis, are present or whether they are mis-assigned reads due to the lack of    <em>Chalara</em>- and <em>Fraxinus</em>-related proteins in the database. <a name="_GoBack"></a>
+Further analysis using alignments to the <em>F. excelsior</em> and <em>C. fraxinea </em>genome will help interpret whether or not other taxa such as<em>Togninia</em> sp., indicated to be present by the MEGAN analysis, are present or whether they are mis-assigned transcripts due to the lack of    <em>Chalara</em>- and <em>Fraxinus</em>-related proteins in the database. <a name="_GoBack"></a>
 </p>
 <h3>
     References
