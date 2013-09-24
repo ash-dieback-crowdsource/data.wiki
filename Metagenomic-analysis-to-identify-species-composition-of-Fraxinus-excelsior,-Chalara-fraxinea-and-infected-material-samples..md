@@ -157,7 +157,7 @@ Mixed material:
             </td>
             <td width="91">
                 <p align="center">
-                    <strong>Normalised transcript</strong>
+                    <strong>Normalised transcripts</strong>
                 </p>
             </td>
             <td width="84">
