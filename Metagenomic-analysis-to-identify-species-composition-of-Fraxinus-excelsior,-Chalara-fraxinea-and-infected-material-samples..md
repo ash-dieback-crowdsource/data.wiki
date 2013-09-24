@@ -2,7 +2,7 @@
     Contributors
 </h3>
 <p>
-    Christine Sambles, David Studholme. University of Exeter, Devon.
+    Christine Sambles and David Studholme. University of Exeter, Devon.
 </p>
 <h3>
     Introduction
