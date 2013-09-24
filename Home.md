@@ -47,4 +47,6 @@ The genome of a purified culture of Chalara fraxinea isolated from infected Ash 
 
 26 May 2012 - [Compositionally Non Homogenous Domains identified](https://github.com/ash-dieback-crowdsource/data/wiki/Compositionally-Non-Homogenous-Domains-CNHD-in-draft-genome)
 
+24 Sept 2013 - [Metagenomic analysis to identify species composition of Fraxinus excelsior, Chalara fraxinea and infected material samples](https://github.com/ash-dieback-crowdsource/data/wiki/Metagenomic-analysis-to-identify-species-composition-of-Fraxinus-excelsior,-Chalara-fraxinea-and-infected-material-samples.)
+
 ## [Who is doing what](https://github.com/ash-dieback-crowdsource/data/wiki/Who-is-doing-what)
