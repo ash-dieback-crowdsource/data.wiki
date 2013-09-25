@@ -924,7 +924,7 @@ in the cell wall of the fungus (<a href="#_ENREF_1" title="Boddi, 2004 #71">Bodd
     ascospores, all 6 SNPs appear to be heterokaryotic. In all other samples the SNPs are homokaryotic/homozygous.
 </p>
 
-[Fig 1](http://img534.imageshack.us/img534/5299/cq5k.png): IGV view of putative cerato-platanin gene in <em>C. fraxinea</em>. The six SNPs called by VarScan are shown in the top track. The next four tracks
+[Fig 1](http://figshare.com/articles/IGV_view_of_putative_cerato_platanin_gene_in_C_fraxinea_/807685): IGV view of putative cerato-platanin gene in <em>C. fraxinea</em>. The six SNPs called by VarScan are shown in the top track. The next four tracks
     show the homokaryotic/homozygous SNPs which are the same in FERA93, FERA232, FERA233 and FERA94, the sixth track shows possible heterokaryotic SNPs in the
     mature fruiting body (MFB1) and the last three tracks show that the homokaryotic/homozygous SNPs which resemble the KW1 genome sequence are also present in
     FERA88, FERA105 and the primordial fruiting body (PFB1).
@@ -935,7 +935,7 @@ in the cell wall of the fungus (<a href="#_ENREF_1" title="Boddi, 2004 #71">Bodd
     presence of other fungi, such as <em>Phytothphora</em> sp. and <em>Togninia</em> sp. in the mixed samples interfering with the SNP calling.
 </p>
 
-[Fig 2](http://imageshack.us/a/img823/613/yj90.png): Normalised number of SNPs against bases with &gt;=10X .
+[Fig 2](http://figshare.com/articles/Normalised_number_of_SNPs_in_C_fraxinea_against_bases_with_10X_/807683): Normalised number of SNPs against bases with &gt;=10X .
 
 <h3>
     References
