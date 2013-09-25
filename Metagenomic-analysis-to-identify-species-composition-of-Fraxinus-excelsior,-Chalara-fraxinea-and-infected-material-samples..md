@@ -440,7 +440,7 @@ California (<a href="#_ENREF_1" title="Eskalen, 2005a #67">Eskalen, et al., 2005
 For the nominally pure sample of <em>C. fraxinea</em> isolate <strong>KW1,</strong> only 32% of transcripts were assigned to Helotiales. However,
     66% of transcripts were assigned to Fungi with 16% not assigned to a taxa and 17% had no significant similarity to proteins in the GenBank BLAST database. This is likely to be due to insufficient sequence data in the GenBank database from <em>Chalara</em> and closely related species.
 </p>
-[Fig 1](http://img405.imageshack.us/img405/7825/byly.png): Metagenomic analysis of <em>Fraxinus excelsior</em>, <em>Chalara fraxinea</em> and four infected material samples (AT1, AT2, Upton and Holt).
+[Fig 1](http://figshare.com/articles/Metagenomic_analysis_of_Fraxinus_excelsior_Chalara_fraxinea_and_four_infected_material_samples_AT1_AT2_Upton_and_Holt_/807684): Metagenomic analysis of <em>Fraxinus excelsior</em>, <em>Chalara fraxinea</em> and four infected material samples (AT1, AT2, Upton and Holt).
 
 <p>
 Further analysis using alignments to the <em>F. excelsior</em> and <em>C. fraxinea </em>genome will help interpret whether or not other taxa such as<em>Togninia</em> sp., indicated to be present by the MEGAN analysis, are present or whether they are mis-assigned transcripts due to the lack of    <em>Chalara</em>- and <em>Fraxinus</em>-related proteins in the database. <a name="_GoBack"></a>
