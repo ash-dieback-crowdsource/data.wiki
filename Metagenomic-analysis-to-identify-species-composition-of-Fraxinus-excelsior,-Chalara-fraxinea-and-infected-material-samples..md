@@ -336,7 +336,7 @@ Mixed material:
     </table>
 </div>
 <p>
-    Table 1: Transcripts binned to Helotiales and Viridiplantae in normalised comparison for each sample.
+    Table 1: Percentage of transcripts binned to Helotiales and Viridiplantae in normalised comparison for each sample.
 </p>
 <p>
 In the data from <strong>Upton</strong> mixed material, 74% of the transcripts were not binned within the Helotiales or Viridiplantae, which is where    <em>C. fraxinea </em>and <em>F. excelsior</em> transcripts are expected to fall, based on the results from pure isolate of <em>C. fraxinea </em>and the
