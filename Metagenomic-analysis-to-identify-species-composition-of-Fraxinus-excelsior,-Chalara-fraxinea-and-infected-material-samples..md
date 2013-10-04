@@ -109,312 +109,232 @@ Mixed material:
     Results
 </h3>
 <p>
-    For each of the six samples, we identified the numbers of transcripts assigned to Helotiales (the order in which <em>C. fraxinea</em> is classified) and to
+    For each of the six samples, we identified the numbers and percentages of transcripts assigned to Helotiales (the order in which <em>C. fraxinea</em> is classified) and to
     Viridiplantae (green plants). The results are summarised in Table 1. Transcripts from the (nominally) <em>C. fraxinea</em> isolate KW1, binned into the
     classes of Dothideomycetes, Eurotiomycetes, Leotiomycetes and Sordariomycetes, which all reside within the subphylum of Pezizomycotina. This result is
     consistent with the sequenced sample being pure <em>Chalara</em>. As expected, all of the bin-able transcripts from the <em>F. excelsior</em> ATU1
     transcripts fell within the Viridiplantae kingdom, specifically within the group of flowering plants (Magnoliophyta).
 </p>
-<table border="1" cellpadding="0" cellspacing="0">
-    <tbody>
-        <tr>
-            <td rowspan="2" width="88">
-                <p align="center">
-                    <strong>Sample</strong>
-                </p>
-            </td>
-            <td rowspan="2" width="108">
-                <p align="center">
-                    <strong>Sample Type</strong>
-                </p>
-            </td>
-            <td colspan="2" width="170">
-                <p align="center">
-                    <strong>Helotiales</strong>
-                </p>
-            </td>
-            <td colspan="2" width="175">
-                <p align="center">
-                    <strong>Viridiplantae</strong>
-                </p>
-            </td>
-            <td rowspan="2" width="75">
-                <p align="center">
-                    <strong>Non H/V Percent</strong>
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td width="85">
-                <p align="center">
-                    <strong>Normalised transcripts</strong>
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    <strong>Percent</strong>
-                </p>
-            </td>
-            <td width="91">
-                <p align="center">
-                    <strong>Normalised transcripts</strong>
-                </p>
-            </td>
-            <td width="84">
-                <p align="center">
-                    <strong>Percent</strong>
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td width="88">
-                <p align="center">
-                    <a name="_Hlk367703473"></a>
-                    <a
-                        href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/fraxinus_excelsior/Ashwellthorpe_ATU1/assemblies/ATU1_Trinity.fasta"
-                    >
-                        ATU1
-                    </a>
-                </p>
-            </td>
-            <td width="108">
-                <p align="center">
-                    <em>F. excelsior</em>
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    0
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    0%
-                </p>
-            </td>
-            <td width="91">
-                <p align="center">
-                    79,438
-                </p>
-            </td>
-            <td width="84">
-                <p align="center">
-                    79%
-                </p>
-            </td>
-            <td width="75">
-                <p align="center">
-                    21%
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td width="88">
-                <p align="center">
-                    <a
-                        href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/chalara_fraxinea/Kenninghall_wood_KW1/assemblies/RNAseq/KW1_mycelia_RNAseq_Trinity.fasta"
-                    >
-                        KW1
-                    </a>
-                </p>
-            </td>
-            <td width="108">
-                <p align="center">
-                    <em>C. fraxinea</em>
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    32,350
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    32%
-                </p>
-            </td>
-            <td width="91">
-                <p align="center">
-                    0
-                </p>
-            </td>
-            <td width="84">
-                <p align="center">
-                    0%
-                </p>
-            </td>
-            <td width="75">
-                <p align="center">
-                    68%
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td width="88">
-                <p align="center">
-                    <a
-                        href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/mixed_material/ashwellthorpe_AT1/assemblies/AT1_Trinity-r2012-10-05.fasta"
-                    >
-                        AT1
-                    </a>
-                </p>
-            </td>
-            <td width="108">
-                <p align="center">
-                    Mixed material
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    15,853
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    16%
-                </p>
-            </td>
-            <td width="91">
-                <p align="center">
-                    47,202
-                </p>
-            </td>
-            <td width="84">
-                <p align="center">
-                    47%
-                </p>
-            </td>
-            <td width="75">
-                <p align="center">
-                    37%
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td width="88">
-                <p align="center">
-                    <a
-                        href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/mixed_material/ashwellthorpe_AT2/assemblies/AT2_trinity_version2.fasta"
-                    >
-                        AT2
-                    </a>
-                </p>
-            </td>
-            <td width="108">
-                <p align="center">
-                    Mixed material
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    8,889
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    8.9%
-                </p>
-            </td>
-            <td width="91">
-                <p align="center">
-                    54,434
-                </p>
-            </td>
-            <td width="84">
-                <p align="center">
-                    54%
-                </p>
-            </td>
-            <td width="75">
-                <p align="center">
-                    37%
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td width="88">
-                <p align="center">
-                    <a
-                        href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/mixed_material/Upton_broad_and_Marshes_UB1/assemblies/assembly_upton_broad_and_marshes_ub1_trinity.fasta"
-                    >
-                        Upton
-                    </a>
-                </p>
-            </td>
-            <td width="108">
-                <p align="center">
-                    Mixed material
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    12,619
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    13%
-                </p>
-            </td>
-            <td width="91">
-                <p align="center">
-                    12,798
-                </p>
-            </td>
-            <td width="84">
-                <p align="center">
-                    13%
-                </p>
-            </td>
-            <td width="75">
-                <p align="center">
-                    74%
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td width="88">
-                <p align="center">
-                    <a
-                        href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/mixed_material/Holt_Country_Park_HP1/assemblies/assembly_holt_country_park_trinity.fasta"
-                    >
-                        Holt
-                    </a>
-                </p>
-            </td>
-            <td width="108">
-                <p align="center">
-                    Mixed material
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    6,588
-                </p>
-            </td>
-            <td width="85">
-                <p align="center">
-                    6.6%
-                </p>
-            </td>
-            <td width="91">
-                <p align="center">
-                    31,741
-                </p>
-            </td>
-            <td width="84">
-                <p align="center">
-                    32%
-                </p>
-            </td>
-            <td width="75">
-                <p align="center">
-                    61%
-                </p>
-            </td>
-        </tr>
-    </tbody>
-</table>
+<div align="center">
+    <table border="1" cellpadding="0" cellspacing="0">
+        <tbody>
+            <tr>
+                <td width="83">
+                    <p align="center">
+                        <strong>Sample</strong>
+                    </p>
+                </td>
+                <td width="102">
+                    <p align="center">
+                        <strong>Sample Type</strong>
+                    </p>
+                </td>
+                <td width="84">
+                    <p align="center">
+                        <strong>Helotiales</strong>
+                    </p>
+                </td>
+                <td width="97">
+                    <p align="center">
+                        <strong>Viridiplantae</strong>
+                    </p>
+                </td>
+                <td width="91">
+                    <p align="center">
+                        <strong>Non H/V </strong>
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td width="83">
+                    <p align="center">
+                        <a name="_Hlk367703473"></a>
+                        <a
+                            href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/fraxinus_excelsior/Ashwellthorpe_ATU1/assemblies/ATU1_Trinity.fasta"
+                        >
+                            ATU1
+                        </a>
+                    </p>
+                </td>
+                <td width="102">
+                    <p align="center">
+                        <em>F. excelsior</em>
+                    </p>
+                </td>
+                <td width="84">
+                    <p align="center">
+                        0%
+                    </p>
+                </td>
+                <td width="97">
+                    <p align="center">
+                        79%
+                    </p>
+                </td>
+                <td width="91">
+                    <p align="center">
+                        21%
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td width="83">
+                    <p align="center">
+                        <a
+                            href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/chalara_fraxinea/Kenninghall_wood_KW1/assemblies/RNAseq/KW1_mycelia_RNAseq_Trinity.fasta"
+                        >
+                            KW1
+                        </a>
+                    </p>
+                </td>
+                <td width="102">
+                    <p align="center">
+                        <em>C. fraxinea</em>
+                    </p>
+                </td>
+                <td width="84">
+                    <p align="center">
+                        32%
+                    </p>
+                </td>
+                <td width="97">
+                    <p align="center">
+                        0%
+                    </p>
+                </td>
+                <td width="91">
+                    <p align="center">
+                        68%
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td width="83">
+                    <p align="center">
+                        <a
+                            href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/mixed_material/ashwellthorpe_AT1/assemblies/AT1_Trinity-r2012-10-05.fasta"
+                        >
+                            AT1
+                        </a>
+                    </p>
+                </td>
+                <td width="102">
+                    <p align="center">
+                        Mixed material
+                    </p>
+                </td>
+                <td width="84">
+                    <p align="center">
+                        16%
+                    </p>
+                </td>
+                <td width="97">
+                    <p align="center">
+                        47%
+                    </p>
+                </td>
+                <td width="91">
+                    <p align="center">
+                        37%
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td width="83">
+                    <p align="center">
+                        <a
+                            href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/mixed_material/ashwellthorpe_AT2/assemblies/AT2_trinity_version2.fasta"
+                        >
+                            AT2
+                        </a>
+                    </p>
+                </td>
+                <td width="102">
+                    <p align="center">
+                        Mixed material
+                    </p>
+                </td>
+                <td width="84">
+                    <p align="center">
+                        8.9%
+                    </p>
+                </td>
+                <td width="97">
+                    <p align="center">
+                        54%
+                    </p>
+                </td>
+                <td width="91">
+                    <p align="center">
+                        37%
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td width="83">
+                    <p align="center">
+                        <a
+                            href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/mixed_material/Upton_broad_and_Marshes_UB1/assemblies/assembly_upton_broad_and_marshes_ub1_trinity.fasta"
+                        >
+                            Upton
+                        </a>
+                    </p>
+                </td>
+                <td width="102">
+                    <p align="center">
+                        Mixed material
+                    </p>
+                </td>
+                <td width="84">
+                    <p align="center">
+                        13%
+                    </p>
+                </td>
+                <td width="97">
+                    <p align="center">
+                        13%
+                    </p>
+                </td>
+                <td width="91">
+                    <p align="center">
+                        74%
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td width="83">
+                    <p align="center">
+                        <a
+                            href="https://github.com/ash-dieback-crowdsource/data/blob/master/ash_dieback/mixed_material/Holt_Country_Park_HP1/assemblies/assembly_holt_country_park_trinity.fasta"
+                        >
+                            Holt
+                        </a>
+                    </p>
+                </td>
+                <td width="102">
+                    <p align="center">
+                        Mixed material
+                    </p>
+                </td>
+                <td width="84">
+                    <p align="center">
+                        6.6%
+                    </p>
+                </td>
+                <td width="97">
+                    <p align="center">
+                        32%
+                    </p>
+                </td>
+                <td width="91">
+                    <p align="center">
+                        61%
+                    </p>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
 <p>
     Table 1: Transcripts binned to Helotiales and Viridiplantae in normalised comparison for each sample.
 </p>
