@@ -51,4 +51,6 @@ The genome of a purified culture of Chalara fraxinea isolated from infected Ash 
 
 24 Sept 2013 - [Variant analysis of different isolates and fruiting bodies of Chalara fraxinea](https://github.com/ash-dieback-crowdsource/data/wiki/Variant-analysis-of-different-isolates-and-fruiting-bodies-of-Chalara-fraxinea.)
 
+27 Jan 2014 - [Potential inhibition of a putative alternative oxidase identified in C. fraxinea reduces fungal growth in culture](http://oadb.tsl.ac.uk/?p=729)
+
 ## [Who is doing what](https://github.com/ash-dieback-crowdsource/data/wiki/Who-is-doing-what)
