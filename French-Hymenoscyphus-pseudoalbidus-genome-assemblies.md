@@ -12,7 +12,7 @@ LAN-M-1: Apr-09, Languimberg (France)
 
 FON-M-1: Apr-09, Fontenoy-le-Chateau (France)
 
-In each case single sequencing libraries were made and sequenced on illumina miSeq (LSVM82 and MIG-M-1) or illumina HiSeq2500 (remainder) instruments.
+In each case single sequencing libraries were made and sequenced on Illumina MiSeq (LSVM82 and MIG-M-1) or Illumina HiSeq2500 (remainder) instruments.
 
 The assemblies are preliminary assemblies carried out to address issues of contamination (minimal, except perhaps for LSVM82). The assembly statistics and comparisons to the K1 strain sequenced from Ashwellthorpe are available as below.
 
