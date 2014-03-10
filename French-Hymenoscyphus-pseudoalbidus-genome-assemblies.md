@@ -18,6 +18,10 @@ The assemblies are preliminary assemblies carried out to address issues of conta
 
 <http://www.nematodes.org/downloads/ashdieback/assembly_data/>
 
+The raw reads are available from the site below and will be on ENA soon.
+
+<http://www.nematodes.org/downloads/ashdieback/raw_data/>
+
 
 
 
