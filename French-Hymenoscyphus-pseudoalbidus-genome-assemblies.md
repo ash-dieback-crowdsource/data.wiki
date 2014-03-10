@@ -1,5 +1,5 @@
 Edinburgh (Blaxter lab and Edinburgh Genomics) have generated and assembled genome data from a set of French H. pseudoalbidus isolates supplied by Dr Renaud Ioos, Cécile Guinet and Claude Husson.
-LSVM82	Hymenoscyphus pseudoalbidus	May-08	France	Mersuay (France)
+LSVM82	    Hymenoscyphus pseudoalbidus	May-08	France	Mersuay (France)
 MIG-M-1	Hymenoscyphus pseudoalbidus	Apr-09	France	Migneville (France)
 GIR-M-2	Hymenoscyphus pseudoalbidus	Apr-09	France	Girecourt-sur-Durbion (France)
 LAN-M-1	Hymenoscyphus pseudoalbidus	Apr-09	France	Languimberg (France)
