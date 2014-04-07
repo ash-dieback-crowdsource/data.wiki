@@ -53,6 +53,6 @@ The genome of a purified culture of Chalara fraxinea isolated from infected Ash 
 
 27 Jan 2014 - [Potential inhibition of a putative alternative oxidase identified in C. fraxinea reduces fungal growth in culture](http://oadb.tsl.ac.uk/?p=729)
 
-07 Apr 2014 - [Identification of protein coding genes putatively involved in infection by combining metagenomics analysis and protein orthologue clustering](https://github.com/ash-dieback-crowdsource/data/wiki/Identification-of-protein-coding-genes-putatively-involved-in-infection-by-combining-metagenomics-analysis-and-protein-orthologue-clustering)
+07 Apr 2014 - [Identification of protein coding genes putatively involved in infection by combining metagenomics analysis and protein orthologue clustering](https://github.com/ash-dieback-crowdsource/data/wiki/Identification-of-protein-coding-genes-putatively-involved-in-infection-by-combining-metagenomics-analysis-and-protein-orthologue-clustering.)
 
 ## [Who is doing what](https://github.com/ash-dieback-crowdsource/data/wiki/Who-is-doing-what)
